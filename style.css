@@ -1,0 +1,28 @@
+
+body {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-card {
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3);
+    background-color: #ffffff;
+}
+
+.btn-custom {
+    transition: all 0.3s ease;
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+
+.btn-custom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.4);
+}

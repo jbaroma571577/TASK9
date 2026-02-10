@@ -1,0 +1,30 @@
+body {
+    background: #232526;
+    background: linear-gradient(to right, #414345, #232526);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.door-btn {
+    width: 80px;
+    height: 100px;
+    font-weight: bold;
+    border-width: 2px;
+    transition: all 0.3s;
+}
+
+.door-btn:hover {
+    transform: translateY(-5px);
+    background-color: #f8f9fa;
+    color: #0d6efd;
+}

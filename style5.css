@@ -1,0 +1,40 @@
+body {
+    background: radial-gradient(circle, #fceabb 0%, #f8b500 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.custom-card {
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    background: #fff;
+}
+
+.coin-display {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.btn-circle:active {
+    transform: scale(0.9);
+}
+
+.btn-custom {
+    border-radius: 12px;
+}

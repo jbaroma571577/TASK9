@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(135deg, #1d976c 0%, #93f9b9 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+.btn-custom {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.error-text { color: #dc3545; }
+.success-text { color: #198754; }
